@@ -1,0 +1,88 @@
+<!-- LOGIN PAGE -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" src="style.css">
+    <style>
+        * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(120deg,#6a11cb,#2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    width: 350px;
+}
+.card{
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px;
+    text-align: center;
+
+}
+.card h2{
+    margin-bottom: 5px;
+}
+.card p {
+    color: #777;
+    font-size: 14px;
+}
+.card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1 px solid #ccc;
+}
+
+.card button {
+
+    width: 100%;
+    padding: 12px;
+    background: #2575fc;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.card button:hover {
+    background: #1a5ed8;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+a {
+    font-size: 14px;
+    text-decoration: none;
+    color: #2575fc;
+}
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Login</h2>
+            <input type="email"  id="loginEmail" placeholder="Email" required>
+            <input type="password"  id="loginPassword" placeholder="Password" min="3" required>
+            <button onclick="login()">Login</button>
+            <p>New user? <a href="register.html">Register</a></p>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

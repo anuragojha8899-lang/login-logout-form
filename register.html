@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Register</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="card">
+                <h2>Register</h2>
+                <input type="text" id="name" placeholder="Name" required min="3">
+                <input type="email" id="email" placeholder="Email"required>
+                <input type="password" id="password" placeholder="Password" required min="3" max="8">
+                <input type="password" id="confirmPassword" placeholder="confirmPassword">
+                <button onclick="register()">Register</button>
+
+                <p>Already have an Account? <a href="index.html">Login</a></p>
+            </div>
+        </div>
+
+        <script src="auth.js"></script>
+    </body>
+</html>
